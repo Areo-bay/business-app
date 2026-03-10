@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Business | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head >
+<body>
+    <header>
+        <nav>
+            <div class="logo">BizName</div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>High-Quality Solutions for Your Business</h1>
+        <p>We help you grow with modern technology and expert advice.</p>
+        <a href="#contact" class="btn">Get Started</a>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Consulting</h3>
+                <p>Expert strategies to scale your operations.</p>
+            </div>
+            <div class="card">
+                <h3>Development</h3>
+                <p>Custom software built for your specific needs.</p>
+            </div>
+            <div class="card">
+                <h3>Marketing</h3>
+                <p>Digital reach that puts you in front of customers.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Contact us: hello@business.com</p>
+        <p>&copy; 2026 BizName Inc.</p>
+        
+    <h2>Contact Us</h2>
+    <p>Have a question? Send us a message!</p>
+    
+    <form action="https://formspree.io/f/your-endpoint" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="_replyto" placeholder="Your Email" required>
+        <textarea name="message" placeholder="How can we help?" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    
+    <p>&copy; 2026 BizName Inc.</p>
+    <section id="faq" class="container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-wrapper">
+        <details>
+            <summary>How long does a project usually take?</summary>
+            <p>Most standard projects are completed within 2 to 4 weeks depending on the complexity.</p>
+        </details>
+
+        <details>
+            <summary>Do you offer custom pricing packages?</summary>
+            <p>Yes! We tailor our services to fit your specific business goals and budget.</p>
+        </details>
+
+        <details>
+            <summary>Is technical support included?</summary>
+            <p>Absolutely. We provide 3 months of free post-launch support for every client.</p>
+        </details>
+    </div>
+</section>
+<div class="social-links">
+    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+</div>
+<section id="location" class="container">
+    <h2>Find Us</h2>
+    <p>Visit our office in Afosu, Ghana. We look forward to seeing you!</p>
+    
+    <div class="map-container">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15858.917179040331!2d-1.006813!3d6.35974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfda3320e1dd490b%3A0x2d116b3669acebab!2sAfosu!5e0!3m2!1sen!2sgh!4v1710000000000!5m2!1sen!2sgh" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+</footer>
+    </footer><script>
+    const btn = document.getElementById("theme-toggle");
+    
+    btn.addEventListener("click", function() {
+        // Toggle the 'dark-theme' class on the body
+        document.body.classList.toggle("dark-theme");
+        
+        // Update the button text based on the current mode
+        if (document.body.classList.contains("dark-theme")) {
+            btn.textContent = "☀️ Light Mode";
+        } else {
+            btn.textContent = "🌙 Dark Mode";
+        }
+    });
+</script>
+</body>
+</html>
